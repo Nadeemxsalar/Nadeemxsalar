@@ -18,7 +18,7 @@
 - 🧠 **Founder & Innovator:** Founder of **aivox ai** — *Building next-generation AI solutions.*
 - 👯 **Open to Collaboration:** Projects involving **Modern UI/UX**, **Glassmorphism**, and **React-based** applications.
 - 🤝 **Focus Area:** Advanced **System Design** and Cloud Scalability.
-- 🌱 **Learning Path:** Backend architectures while preparing for my **MCA entrance (June 2026)**.
+- 🌱 **Learning Path:** Sharpening my skills in **Backend Architecture**, **Database Optimization**, and **Web Performance**.
 - 💬 **Ask Me About:** Full-stack Development, **Social Media Growth**, and Viral Content Strategies.
 - ⚡ **Fun Fact:** I secured **Rank #1** in my BCA 3rd year while growing a tech community to **78.3K+ followers**!
 
